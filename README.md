@@ -1,5 +1,11 @@
 tu-repositorio/
-├── index.html
+├── index.html            (sitio, v3.00)
+├── app/                  (AM Race Control: app instalable)
+│   ├── index.html
+│   ├── manifest.webmanifest
+│   ├── sw.js
+│   ├── icons/
+│   └── fonts/
 ├── fuentes/
 │   └── Race_Sport.ttf
 └── fotos/
